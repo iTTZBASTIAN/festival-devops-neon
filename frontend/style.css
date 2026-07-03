@@ -1,0 +1,136 @@
+/* Importamos una tipografía Monospace nostálgica y una Sans-Serif limpia */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+    --bg-color: #0d1117;       /* Azul medianoche profundo, estilo editor de código */
+    --card-bg: #161b2295;      /* Gris azulado translúcido para efecto vidrio */
+    --text-main: #e6edf3;     /* Blanco hueso suave que no cansa la vista */
+    --text-muted: #8b949e;    /* Gris ceniza para textos secundarios */
+    --accent-vibe: #9a8c9e;   /* Lavanda marchita (vibras melancólicas) */
+    --accent-gold: #e0af68;   /* Oro viejo / Cálido vintage para resaltar */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Un sutil degradado de fondo que simula un atardecer opaco en la ciudad */
+    background-linear-gradient: to bottom, #0d1117, #13121c;
+}
+
+.container {
+    max-width: 650px;
+    width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    backdrop-filter: blur(8px); /* Efecto esmerilado Lo-Fi */
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+/* Encabezado con estética retro-programación */
+header {
+    text-align: center;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.15);
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Space Mono', monospace;
+    font-size: 2.2rem;
+    color: var(--accent-gold);
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+/* Detalles del Evento */
+.info-box {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.9rem;
+    color: var(--accent-vibe);
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* Sección de Artistas (Lineup) */
+.lineup-section {
+    margin: 30px 0;
+}
+
+h3 {
+    font-family: 'Space Mono', monospace;
+    color: var(--text-main);
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.artist-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.artist-list li {
+    font-family: 'Space Mono', monospace;
+    font-size: 1.1rem;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background: rgba(255, 255, 255, 0.02);
+    border-left: 3px solid var(--accent-vibe);
+    transition: all 0.3s ease;
+}
+
+/* Efecto sutil al pasar el mouse */
+.artist-list li:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-left-color: var(--accent-gold);
+    transform: translateX(5px);
+}
+
+/* Botón Minimalista Nostálgico */
+.btn-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn-tickets {
+    font-family: 'Space Mono', monospace;
+    background-color: transparent;
+    color: var(--accent-gold);
+    border: 1px solid var(--accent-gold);
+    padding: 14px 30px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.btn-tickets:hover {
+    background-color: var(--accent-gold);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px rgba(224, 175, 104, 0.3);
+}
